@@ -9,15 +9,7 @@ TaskFlow allows users to manage tasks efficiently through different workflow sta
 # 📌 Live Demo
 
 Frontend Deployment Link:
-(Add your Vercel deployment link here after deployment)
-
-Example:
-
-```txt
-https://taskflow.vercel.app
-```
-
----
+### task-flow-phi-six.vercel.app
 
 
 
@@ -113,7 +105,7 @@ src/
 ## Clone Repository
 
 ```bash
-git clone <your-github-repository-link>
+git clone <https://github.com/Dhanusha-BH/task-flow>
 ```
 
 ---
